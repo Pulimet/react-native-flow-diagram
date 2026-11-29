@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#7c5cff"/></linearGradient>
+</defs>
+<rect width="1600" height="560" fill="#fff"/>
+<text x="800" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">How react-native-flow-diagram works</text>
+<rect x="40" y="80" width="560" height="340" rx="20" fill="#eef2ff" stroke="#a5b4fc" stroke-width="2"/>
+<text x="64" y="116" font-size="20" font-weight="700" fill="#3730a3">Release app</text>
+<text x="64" y="140" font-size="15" fill="#475569">records only when launched with the flag</text>
+<rect x="72" y="176" width="220" height="90" rx="12" fill="#fff" stroke="#6366f1" stroke-width="2"/>
+<text x="182" y="212" text-anchor="middle" font-size="17" font-weight="600" fill="#0f172a">logSync / logAsync</text>
+<text x="182" y="238" text-anchor="middle" font-size="15" fill="#475569">+ network hooks</text>
+<rect x="352" y="176" width="200" height="90" rx="12" fill="#fff" stroke="#6366f1" stroke-width="2"/>
+<text x="452" y="228" text-anchor="middle" font-size="17" font-weight="600" fill="#0f172a">Recorder</text>
+<path d="M292 221H350" stroke="#475569" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M452 266V316" stroke="#475569" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M92 340v62a14 14 0 0 0 14 14h412a14 14 0 0 0 14-14v-62" fill="#fff" stroke="#6366f1" stroke-width="2" transform="translate(0,0)"/>
+<ellipse cx="312" cy="340" rx="220" ry="14" fill="#fff" stroke="#6366f1" stroke-width="2" transform="translate(0,0)"/>
+<path d="M92 340v50c0 8 98 18 220 18s220-10 220-18v-50" fill="#fff" stroke="#6366f1" stroke-width="2" display="none"/>
+<text x="312" y="376" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">runs/RUN_ID.jsonl</text>
+<text x="312" y="398" text-anchor="middle" font-size="14" fill="#475569">in app storage</text>
+
+<rect x="760" y="80" width="800" height="340" rx="20" fill="#ecfeff" stroke="#67e8f9" stroke-width="2"/>
+<text x="784" y="116" font-size="20" font-weight="700" fill="#155e75">Python CLI (host machine)</text>
+<text x="784" y="140" font-size="15" fill="#475569">drives the launches and builds the reports</text>
+<g font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle">
+<rect x="784" y="176" width="140" height="90" rx="12" fill="#fff" stroke="#06b6d4" stroke-width="2"/><text x="854" y="215">Launch</text><text x="854" y="238" font-size="13" font-weight="400" fill="#475569">flag + run id</text>
+<rect x="964" y="176" width="110" height="90" rx="12" fill="#fff" stroke="#06b6d4" stroke-width="2"/><text x="1019" y="227">Wait</text>
+<rect x="1114" y="176" width="120" height="90" rx="12" fill="#fff" stroke="#06b6d4" stroke-width="2"/><text x="1174" y="227">Pull file</text>
+<rect x="1274" y="176" width="130" height="90" rx="12" fill="#fff" stroke="#06b6d4" stroke-width="2"/><text x="1339" y="227">Normalize</text>
+<rect x="1384" y="316" width="156" height="90" rx="12" fill="url(#g)"/><text x="1462" y="352" fill="#fff">CSV / PNG / SVG</text><text x="1462" y="376" fill="#fff">HTML / raw jsonl</text>
+</g>
+<g stroke="#475569" stroke-width="2.5" marker-end="url(#a)" fill="none">
+<path d="M924 221H962"/><path d="M1074 221H1112"/><path d="M1234 221H1272"/><path d="M1339 266V291H1462V314"/>
+</g>
+<path d="M552 340C700 400 900 360 1174 268" fill="none" stroke="#7c5cff" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#a)" display="none"/>
+<path d="M544 372H1174V270" fill="none" stroke="#7c5cff" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<rect x="620" y="440" width="540" height="40" rx="20" fill="#f5f3ff" stroke="#7c5cff"/>
+<text x="890" y="466" text-anchor="middle" font-size="16" fill="#4c1d95">adb pull &#183; devicectl copy &#183; simctl container</text>
+<text x="800" y="530" text-anchor="middle" font-size="15" fill="#64748b">The recorder is dormant unless the app is launched with the FlowDiagram flag.</text>
+</svg>
