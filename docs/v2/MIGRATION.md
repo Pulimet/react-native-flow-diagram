@@ -62,7 +62,7 @@ saved under `output/<date>/raw/`. Reports gain a "Process start to App init" row
 t0. Emulator and simulator reports are labeled "functional, not representative".
 
 ## Steps
-1. Update the package: `npm i react-native-flow-diagram@2.1.0`, then `cd ios && pod install`.
+1. Update the package: `npm i react-native-flow-diagram@2.1.1`, then `cd ios && pod install`.
 2. Replace the native API calls as in the tables above. Add `onIntent` to `onNewIntent`.
 3. Build a **release** variant (iOS: Release configuration with Development signing) and install it.
 4. Remove libimobiledevice from your setup if you installed it only for this tool.

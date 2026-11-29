@@ -7,7 +7,7 @@ PODS:
     - ReactNativeDependencies
   - FBLazyVector (0.88.1):
     - React-Core-prebuilt
-  - FlowDiagramModule (2.1.0):
+  - FlowDiagramModule (2.1.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2116,7 +2116,7 @@ SPEC CHECKSUMS:
   DoubleConversion: e85e4faac763226bfd1cc4c6a98d8355149b27a5
   fast_float: 908e5ee35999f3d91af4b962ac951acac591866c
   FBLazyVector: 67f73ac20aa6866d00d4319696528211c75a37f8
-  FlowDiagramModule: 1001be624f695c818b58d23aa07597ea7657bbc9
+  FlowDiagramModule: 71fcac3a1c47eac75f42d5f01dab2047f5827591
   fmt: c7776a2a4b1d7ce88b809a1e4d1f7add0f2369df
   glog: b4427c3119645da795ff09985ba9da909c940c96
   hermes-engine: 79484fc4e58f328d01b9339ef899ca633d3702ee
