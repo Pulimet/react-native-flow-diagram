@@ -14,6 +14,6 @@ First ask which version (X.Y.Z). Run `git status` first.
    `cd modules/react-native-flow-diagram && npm install && cd .. && cd .. && npm install && cd ios && pod update && cd ..`
 5. Run `npm run lint`, `npx tsc --noEmit`, `npm test` and fix failures before pushing.
 6. Review `git status` (expect lockfiles and `ios/Podfile.lock` changes), commit "Release X.Y.Z", push, merge to `main`, then tag `vX.Y.Z` and push the tag. Remote is the personal `github-personal` host, so plain git works.
-7. GitHub release: `gh release create vX.Y.Z --target main --title vX.Y.Z -F <notes>` using the new CHANGELOG section as notes. Needs write access to `Pulimet/react-native-flow-diagram`; if `gh` is only `ak3140_ATT` (READ), stop and ask the user to create the release as Pulimet. Publishing the release triggers `.github/workflows/publish.yml` (public npm, needs `NPM_TOKEN` secret). Verify the Actions run succeeds.
+7. GitHub release: `gh release create vX.Y.Z --target main --title vX.Y.Z -F <notes>` using the new CHANGELOG section as notes. Needs write access to `Pulimet/react-native-flow-diagram`; if the active `gh` account only has READ access, stop and ask the user to create the release as Pulimet. Publishing the release triggers `.github/workflows/publish.yml` (public npm, needs `NPM_TOKEN` secret). Verify the Actions run succeeds.
 8. Corporate registry: `cd modules/react-native-flow-diagram && npm publish` (registry comes from `~/.npmrc`; add proxy exports).
 9. Cleanup on request: delete release branches on the remote so only `main` remains.
