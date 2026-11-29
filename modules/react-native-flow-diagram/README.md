@@ -1,4 +1,4 @@
-# react-native-flow-diagram (2.0.0)
+# react-native-flow-diagram (2.1.0)
 
 Measure and visualize app startup flows of React Native apps (Android and iOS) from **release builds**.
 

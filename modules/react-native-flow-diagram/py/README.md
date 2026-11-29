@@ -1,4 +1,4 @@
-# FlowDiagram CLI (2.0.0)
+# FlowDiagram CLI (2.1.0)
 
 Python CLI that launches a release app with the FlowDiagram flag, pulls the JSONL run files and builds CSV, averages and
 PNG, SVG and interactive HTML reports. Setup, flags per target, output files and troubleshooting are in the package README (`../README.md`).
