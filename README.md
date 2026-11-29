@@ -6,6 +6,8 @@ Your app records structured events (`logSync`, `logAsync`, and network requests)
 run file. A Python command line tool (CLI) launches the app N times on an emulator, simulator or physical device, pulls
 the run files, and produces a CSV, averages and a PNG flow diagram.
 
+**Website with screenshots and a quick start: https://pulimet.github.io/react-native-flow-diagram/**
+
 Upgrading from 1.x? See the [migration guide](https://github.com/Pulimet/react-native-flow-diagram/blob/main/docs/v2/MIGRATION.md).
 The [changelog](https://github.com/Pulimet/react-native-flow-diagram/blob/main/CHANGELOG.md) lists all changes.
 

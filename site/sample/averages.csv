@@ -1,0 +1,21 @@
+Time,Duration,Type,Message,Count,Min,Max,All,Full Message
+180,180,AD,Process start -> App init,10,167,194,175 168 194 184 179 194 191 167 170 181,Process start -> App init
+194,194,AD,MainApplication.onCreate -> Start,10,186,212,189 187 186 196 194 188 194 206 188 212,MainApplication.onCreate -> Start
+229,35,AD,MainApplication.setupOkHttpClient -> Done,10,220,249,225 222 222 231 230 222 230 242 220 249,MainApplication.setupOkHttpClient -> Done
+290,0,AD,Worker -> Queued,10,280,313,280 285 280 287 292 285 291 307 283 313,Worker -> Queued
+377,148,AD,MainActivity.onCreate -> Start,10,365,402,371 369 365 371 378 370 382 402 368 399,MainActivity.onCreate -> Start
+514,136,RN,App.tsx -> Render (Sync RN Example),10,497,538,508 503 497 504 520 510 521 537 502 538,App.tsx -> Render (Sync RN Example)
+533,19,RN,App.tsx -> useEffect - Start (Sync RN Example),10,516,557,527 523 516 525 540 528 542 556 522 557,App.tsx -> useEffect - Start (Sync RN Example)
+535,0,NET - REQ,https://jsonplaceholder.typicode.com/todos/1,10,518,559,529 525 518 527 542 530 544 558 524 559,https://jsonplaceholder.typicode.com/todos/1
+540,0,RN,App.tsx -> initAsyncLibrary -> Start - (Async RN E...,10,523,564,534 531 523 532 547 535 550 563 529 564,App.tsx -> initAsyncLibrary -> Start - (Async RN Example)
+543,10,RN,App.tsx -> initSyncLibrary -> Start - (Sync RN Exa...,10,526,567,537 534 526 535 550 538 553 566 532 567,App.tsx -> initSyncLibrary -> Start - (Sync RN Example)
+1047,503,RN,App.tsx -> initSyncLibrary -> End - (Sync RN Examp...,10,1025,1082,1032 1040 1025 1036 1060 1048 1057 1062 1028 1082,App.tsx -> initSyncLibrary -> End - (Sync RN Example)
+1049,2,RN,App.tsx -> useEffect - End (Sync RN Example),10,1027,1084,1034 1042 1027 1038 1062 1050 1059 1064 1030 1084,App.tsx -> useEffect - End (Sync RN Example)
+1089,553,NET - RSP,[200] https://jsonplaceholder.typicode.com/todos/1,10,1067,1124,1074 1082 1067 1078 1102 1090 1099 1104 1070 1124,[200] https://jsonplaceholder.typicode.com/todos/1
+1094,0,RN,App.tsx -> makeNetworkRequest - Network call succe...,10,1072,1128,1079 1087 1072 1083 1107 1096 1104 1109 1075 1128,App.tsx -> makeNetworkRequest - Network call successful (Async RN Example)
+3049,0,RN,App.tsx -> initAsyncLibrary -> End - (Async RN Exa...,10,3027,3084,3034 3042 3027 3038 3062 3050 3059 3064 3030 3084,App.tsx -> initAsyncLibrary -> End - (Async RN Example)
+---,---,---,---,---,---,---,---
+TIME,REPEAT,---,PACKAGE,---,---,---,---
+10,10,---,com.flowdiagram,---,---,---,---
+DEVICE,OS,BUILD,VERSION,T0,NOTE,---,---
+Pixel 8,14,release,1.0,process_start,,---,---

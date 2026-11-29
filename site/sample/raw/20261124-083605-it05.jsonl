@@ -1,0 +1,16 @@
+{"type": "run_start", "schema": 2, "run_id": "20261124-083605-it05", "platform": "android", "app_id": "com.flowdiagram", "app_version": "1.0", "build": "release", "debuggable": false, "os": "14", "device": "Pixel 8", "t0": "process_start", "app_init_ms": 178.7}
+{"type": "event", "seq": 1, "t_ms": 193.6, "src": "AD", "mode": "SYNC", "level": "DEBUG", "msg": "MainApplication.onCreate -> Start", "thread": "main"}
+{"type": "event", "seq": 2, "t_ms": 230.2, "src": "AD", "mode": "SYNC", "level": "DEBUG", "msg": "MainApplication.setupOkHttpClient -> Done", "thread": "main"}
+{"type": "event", "seq": 3, "t_ms": 292.09999999999997, "src": "AD", "mode": "ASYNC", "level": "DEBUG", "msg": "Worker -> Queued", "thread": "pool-1"}
+{"type": "event", "seq": 4, "t_ms": 378.4, "src": "AD", "mode": "SYNC", "level": "DEBUG", "msg": "MainActivity.onCreate -> Start", "thread": "main"}
+{"type": "event", "seq": 5, "t_ms": 520.0999999999999, "src": "RN", "mode": "SYNC", "level": "DEBUG", "msg": "App.tsx -> Render (Sync RN Example)", "thread": "js"}
+{"type": "event", "seq": 6, "t_ms": 540.1999999999999, "src": "RN", "mode": "SYNC", "level": "DEBUG", "msg": "App.tsx -> useEffect - Start (Sync RN Example)", "thread": "js"}
+{"type": "net", "seq": 7, "t_ms": 542.1999999999999, "phase": "REQ", "req_id": 1, "url": "https://jsonplaceholder.typicode.com/todos/1"}
+{"type": "event", "seq": 8, "t_ms": 547.4999999999999, "src": "RN", "mode": "ASYNC", "level": "DEBUG", "msg": "App.tsx -> initAsyncLibrary -> Start - (Async RN Example)", "thread": "js"}
+{"type": "event", "seq": 9, "t_ms": 550.4999999999999, "src": "RN", "mode": "SYNC", "level": "DEBUG", "msg": "App.tsx -> initSyncLibrary -> Start - (Sync RN Example)", "thread": "js"}
+{"type": "event", "seq": 10, "t_ms": 1060.1, "src": "RN", "mode": "SYNC", "level": "DEBUG", "msg": "App.tsx -> initSyncLibrary -> End - (Sync RN Example)", "thread": "js"}
+{"type": "event", "seq": 11, "t_ms": 1062.1, "src": "RN", "mode": "SYNC", "level": "DEBUG", "msg": "App.tsx -> useEffect - End (Sync RN Example)", "thread": "js"}
+{"type": "net", "seq": 12, "t_ms": 1102.1, "phase": "RSP", "req_id": 1, "url": "https://jsonplaceholder.typicode.com/todos/1", "status": 200, "dur_ms": 277}
+{"type": "event", "seq": 13, "t_ms": 1107.1, "src": "RN", "mode": "ASYNC", "level": "DEBUG", "msg": "App.tsx -> makeNetworkRequest - Network call successful (Async RN Example)", "thread": "js"}
+{"type": "event", "seq": 14, "t_ms": 3062.1, "src": "RN", "mode": "ASYNC", "level": "DEBUG", "msg": "App.tsx -> initAsyncLibrary -> End - (Async RN Example)", "thread": "js"}
+{"type": "run_end", "seq": 15, "t_ms": 3162.1, "reason": "flush"}
