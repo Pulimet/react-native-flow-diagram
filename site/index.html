@@ -31,6 +31,7 @@
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
       <nav id="nav-links" class="links" aria-label="Primary">
+        <a href="#why">Why</a>
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
         <a href="#gallery">Gallery</a>
@@ -51,7 +52,7 @@
         <div class="hero-copy">
           <p class="eyebrow">Android &amp; iOS &middot; React Native 0.78+ &middot; v2.1.0</p>
           <h1>See exactly where your app's <span class="grad">startup time</span> goes.</h1>
-          <p class="lead">Record structured events from a <strong>release build</strong>, launch the app N times on a device, emulator or simulator, and get averaged CSVs, a flow diagram and an interactive report. No guessing, no debug-build noise.</p>
+          <p class="lead">When a mobile app opens slowly, users leave. This tool shows you <strong>what the app does in the first seconds after the tap, and how long each step takes</strong>, so you know exactly what to fix. For React Native apps on Android and iOS.</p>
           <div class="cta">
             <a class="btn primary" href="#quickstart">Get started</a>
             <a class="btn" href="sample/report.html">Open live sample report</a>
@@ -71,6 +72,32 @@
       </div>
     </section>
 
+    <section id="why" class="section">
+      <div class="wrap">
+        <h2>What problem does it solve?</h2>
+        <p class="sub">A slow app start is easy to feel and hard to explain. This tool turns the feeling into numbers.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>The problem</h3>
+            <p>When you tap an app icon, dozens of things happen before the first screen appears: the app loads code, starts services, calls the network and more. If it feels slow, nobody knows which step is to blame, and guessing wastes days.</p>
+          </article>
+          <article class="card">
+            <h3>The idea</h3>
+            <p>Think of a stopwatch with lap times. The app notes a short message at each step ("config loaded", "first request sent"). The tool opens the app many times, collects those notes and averages them, so one unlucky run does not mislead you.</p>
+          </article>
+          <article class="card">
+            <h3>What you get</h3>
+            <p>A clear picture and a table: which steps run, in what order, and which are the slowest. Share it with your team, compare before and after a change, and prove that a fix really made the app faster.</p>
+          </article>
+        </div>
+        <ul class="why-list">
+          <li><strong>Who is it for?</strong> Developers and teams who build React Native apps and care about how fast they open.</li>
+          <li><strong>Do I need to be an expert?</strong> No. Add a few one-line log calls, run one command, open the report.</li>
+          <li><strong>Is it safe for real users?</strong> Yes. It stays switched off unless the app is launched with a special flag.</li>
+        </ul>
+      </div>
+    </section>
+
     <section class="stats" aria-label="Highlights">
       <div class="wrap stat-grid">
         <div><strong>2</strong><span>platforms: Android and iOS</span></div>
@@ -82,8 +109,8 @@
 
     <section id="how" class="section">
       <div class="wrap">
-        <h2>How it works</h2>
-        <p class="sub">Your app records. A Python CLI drives the launches and builds the reports.</p>
+        <h2>How it works, in three steps</h2>
+        <p class="sub">Your app takes notes. A command line tool starts the app several times and turns the notes into reports.</p>
         <ol class="steps">
           <li>
             <span class="num">1</span>
